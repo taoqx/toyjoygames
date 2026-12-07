@@ -32,10 +32,9 @@ function initHeaderScroll() {
  * Initializes carousels for app screenshot displays
  */
 function initCarousels() {
-    const carousels = ['carousel-freeze', 'carousel-tinytaps', 'carousel-airtrans', 'carousel-coloring'];
+    const carousels = document.querySelectorAll('.screenshot-carousel');
     
-    carousels.forEach(id => {
-        const carousel = document.getElementById(id);
+    carousels.forEach(carousel => {
         if (!carousel) return;
         
         const track = carousel.querySelector('.carousel-track');
