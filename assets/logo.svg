@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="tjg-bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="tjg-accent" x1="8" y1="8" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="url(#tjg-bg)"/>
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="10.25" stroke="white" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Minimalist geometric 'TJ' spark / studio monogram -->
+  <path d="M11 13.5H29" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M20 13.5V24.5C20 26.9853 17.9853 29 15.5 29C13.6 29 12.1 27.9 11.5 26.3" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="27.5" cy="26.5" r="3" fill="url(#tjg-accent)"/>
+</svg>

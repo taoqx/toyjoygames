@@ -109,59 +109,22 @@ function initCarousels() {
 }
 
 /**
- * Playful Easter egg when user clicks the logo game controller emoji
+ * Subtle studio micro-interaction when clicking the brand monogram
  */
 function initEasterEgg() {
-    const logoIcon = document.querySelector('.logo-icon');
+    const logoIcon = document.querySelector('.logo-mark, .logo-icon');
     if (!logoIcon) return;
     
     logoIcon.addEventListener('click', () => {
-        // Spin the controller emoji
-        logoIcon.style.transition = 'transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
-        logoIcon.style.transform = 'rotate(360deg) scale(1.4)';
+        logoIcon.style.transition = 'transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)';
+        logoIcon.style.transform = 'rotate(360deg) scale(1.08)';
         
-        // Reset rotation after animation completes
         setTimeout(() => {
             logoIcon.style.transition = 'none';
             logoIcon.style.transform = 'none';
             setTimeout(() => {
                 logoIcon.style.transition = '';
             }, 50);
-        }, 800);
-        
-        // Spawn small colorful floating emojis around the logo
-        const logoArea = document.querySelector('.logo-area');
-        const emojis = ['🌟', '✨', '🔥', '💖', '🕹️', '🎨'];
-        
-        for (let i = 0; i < 6; i++) {
-            const span = document.createElement('span');
-            span.innerText = emojis[Math.floor(Math.random() * emojis.length)];
-            span.style.position = 'absolute';
-            span.style.left = '20px';
-            span.style.top = '10px';
-            span.style.fontSize = '1.2rem';
-            span.style.pointerEvents = 'none';
-            span.style.zIndex = '999';
-            span.style.transition = 'all 1s ease-out';
-            
-            logoArea.appendChild(span);
-            
-            // Random direction vectors
-            const angle = (Math.random() * Math.PI * 2);
-            const distance = 40 + Math.random() * 60;
-            const x = Math.cos(angle) * distance;
-            const y = Math.sin(angle) * distance;
-            
-            // Trigger animation frame
-            requestAnimationFrame(() => {
-                span.style.transform = `translate(${x}px, ${y}px) scale(0.2)`;
-                span.style.opacity = '0';
-            });
-            
-            // Clean up elements
-            setTimeout(() => {
-                span.remove();
-            }, 1000);
-        }
+        }, 600);
     });
 }
