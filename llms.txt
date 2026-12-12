@@ -1,0 +1,34 @@
+# ToyJoyGames
+
+> ToyJoyGames is an independent Android app studio building focused utilities and calm, family-safe apps engineered around clean interfaces, offline reliability, and local-first privacy—with no invasive tracking and no mandatory accounts.
+
+- Website: https://toyjoygames.com/
+- Contact & Support: taoqx07@gmail.com
+- Studio Privacy Policy: https://toyjoygames.com/privacy/
+
+## Featured Experiment Apps (Detailed Product Pages)
+
+- [Baby Tap: Calm Sensory Play](https://toyjoygames.com/baby-tap/): 100% ad-free, completely offline Android sensory play app for infants and young toddlers. Features gentle high-contrast animations, calming acoustic feedback, a built-in toddler-safe child screen lock (compatible with Android App Pinning), and zero account or ad tracking.
+  - Google Play: https://play.google.com/store/apps/details?id=com.toyjoygames.toyjoyboxmini
+  - Privacy Policy: https://toyjoygames.com/babytoy/privacy/
+  - Best for: Parents looking for a calm, low-stimulation, ad-free offline baby app for flights, car rides, or quiet moments without cartoon overload.
+
+- [Freeze: App Blocker & Focus](https://toyjoygames.com/freeze/): Minimalist, local-first Android app blocker designed to stop doomscrolling on Instagram, TikTok, YouTube, and Reddit. Offers one-tap distraction blocking, focus sessions and schedules, and minimal calming lock interstitials. Requires no account; all installed app package matching runs strictly on-device with zero cloud uploads and zero ad profiling.
+  - Google Play: https://play.google.com/store/apps/details?id=com.toyjoygames.snapenglish
+  - Privacy Policy: https://toyjoygames.com/se/privacy/
+  - Best for: Students, remote workers, and digital minimalists who want a clean, private Android app blocker without login walls or cluttered dashboards.
+
+## Other Official Android Apps
+
+- **Pocket Receipt: Invoice Maker** (`com.toyjoygames.pocketreceipt`): Offline-first digital receipt and PDF invoice maker for freelancers and small businesses with custom branding, tax, and signatures stored locally on-device.
+  - Google Play: https://play.google.com/store/apps/details?id=com.toyjoygames.pocketreceipt
+  - Privacy Policy: https://toyjoygames.com/pocketreceipt/privacy/
+  - Terms of Service: https://toyjoygames.com/pocketreceipt/terms/
+
+- **Magic Coloring: Toddler Paint** (`com.toyjoygames.petsteps`): 100% ad-free, offline toddler coloring book with 400+ hand-illustrated pages designed for safe, creative play without pop-ups.
+  - Google Play: https://play.google.com/store/apps/details?id=com.toyjoygames.petsteps
+  - Privacy Policy: https://toyjoygames.com/coloring/privacy/
+
+- **WiFi File Transfer & PC Mirror** (`com.toyjoygames.lansend`): Share files and mirror an Android screen to any desktop web browser over local Wi-Fi—no USB cables, no PC software install, and no cloud uploads required.
+  - Google Play: https://play.google.com/store/apps/details?id=com.toyjoygames.lansend
+  - Privacy Policy: https://toyjoygames.com/airtransfer/privacy/

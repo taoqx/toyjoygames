@@ -13,21 +13,32 @@
     <meta property="og:url" content="https://toyjoygames.com/">
     <meta property="og:title" content="ToyJoyGames — Independent Mobile App Studio">
     <meta property="og:description" content="Thoughtful, privacy-first mobile apps crafted with precision: Pocket Receipt, Magic Coloring, WiFi File Transfer, Freeze, and Baby Tap.">
-    <meta property="og:image" content="https://toyjoygames.com/assets/google-play-badge.svg">
+    <meta property="og:image" content="https://toyjoygames.com/assets/og-studio.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://toyjoygames.com/">
-    <meta property="twitter:title" content="ToyJoyGames — Independent Mobile App Studio">
-    <meta property="twitter:description" content="Thoughtful, privacy-first mobile apps crafted with precision: Pocket Receipt, Magic Coloring, WiFi File Transfer, Freeze, and Baby Tap.">
-    <meta property="twitter:image" content="https://toyjoygames.com/assets/google-play-badge.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://toyjoygames.com/">
+    <meta name="twitter:title" content="ToyJoyGames — Independent Mobile App Studio">
+    <meta name="twitter:description" content="Thoughtful, privacy-first mobile apps crafted with precision: Pocket Receipt, Magic Coloring, WiFi File Transfer, Freeze, and Baby Tap.">
+    <meta name="twitter:image" content="https://toyjoygames.com/assets/og-studio.png">
 
     <!-- Google Fonts: Plus Jakarta Sans + Inter for Refined Studio Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=20261210">
+    <link rel="stylesheet" href="style.css?v=20261212">
+
+    <!-- Google Tag Manager (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YKHVXBRQ5Y"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-YKHVXBRQ5Y');
+    </script>
 
     <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -55,6 +66,9 @@
           "@type": "SoftwareApplication",
           "@id": "https://toyjoygames.com/#pocketreceipt",
           "name": "Pocket Receipt: Invoice Maker",
+          "url": "https://toyjoygames.com/#app-pocketreceipt",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.pocketreceipt",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.pocketreceipt",
           "operatingSystem": "ANDROID",
           "applicationCategory": "BusinessApplication",
           "offers": {
@@ -71,6 +85,9 @@
           "@type": "SoftwareApplication",
           "@id": "https://toyjoygames.com/#coloring",
           "name": "Magic Coloring: Toddler Paint",
+          "url": "https://toyjoygames.com/#app-coloring",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.petsteps",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.petsteps",
           "operatingSystem": "ANDROID",
           "applicationCategory": "GameApplication",
           "offers": {
@@ -87,6 +104,9 @@
           "@type": "SoftwareApplication",
           "@id": "https://toyjoygames.com/#airtrans",
           "name": "WiFi File Transfer & PC Mirror",
+          "url": "https://toyjoygames.com/#app-airtrans",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.lansend",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.lansend",
           "operatingSystem": "ANDROID",
           "applicationCategory": "UtilityApplication",
           "offers": {
@@ -101,8 +121,11 @@
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://toyjoygames.com/#freeze",
+          "@id": "https://toyjoygames.com/freeze/#app",
           "name": "Freeze: App Blocker & Focus",
+          "url": "https://toyjoygames.com/freeze/",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.snapenglish",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.snapenglish",
           "operatingSystem": "ANDROID",
           "applicationCategory": "ProductivityApplication",
           "offers": {
@@ -110,15 +133,18 @@
             "price": "0.00",
             "priceCurrency": "USD"
           },
-          "description": "Block distracting apps, stop mindless scrolling, and boost your daily focus. Reclaim your most valuable time with a single tap.",
+          "description": "Block distracting apps, stop mindless scrolling, and boost your daily focus with local-first privacy and no account required.",
           "publisher": {
             "@id": "https://toyjoygames.com/#organization"
           }
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://toyjoygames.com/#tinytaps",
+          "@id": "https://toyjoygames.com/baby-tap/#app",
           "name": "Baby Tap: Calm Sensory Play",
+          "url": "https://toyjoygames.com/baby-tap/",
+          "downloadUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.toyjoyboxmini",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.toyjoygames.toyjoyboxmini",
           "operatingSystem": "ANDROID",
           "applicationCategory": "GameApplication",
           "offers": {
@@ -126,7 +152,7 @@
             "price": "0.00",
             "priceCurrency": "USD"
           },
-          "description": "Quiet sensory play designed for infants and toddlers. Includes a child lock function to prevent accidental exits, keeping baby calm and engaged.",
+          "description": "100% ad-free, offline calm sensory play designed for infants and toddlers. Includes gentle high-contrast animations and a toddler-safe child lock.",
           "publisher": {
             "@id": "https://toyjoygames.com/#organization"
           }
@@ -179,7 +205,7 @@
                         <span class="studio-panel-count">Google Play · 5 Apps</span>
                     </div>
                     <div class="hero-card-stack">
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.pocketreceipt" target="_blank" class="studio-app-tile" title="Pocket Receipt: Invoice Maker on Google Play">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.pocketreceipt&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_hero_pocketreceipt" target="_blank" rel="noopener noreferrer" class="studio-app-tile" title="Pocket Receipt: Invoice Maker on Google Play" data-app-name="Pocket Receipt" data-cta-location="home_hero">
                             <img src="https://play-lh.googleusercontent.com/pcsb/AEecphYs15foYhk_KL63oaYKKN124bVOAUrqbFa5ZWeJ-bHqx46gZy2aM85SSehlA4Faw5W7fz4FbmwAlTbK2W7CYEcN0rdQHYw=w240-h480-rw" alt="Pocket Receipt App Icon" width="46" height="46">
                             <div class="studio-tile-info">
                                 <span class="studio-tile-name">Pocket Receipt</span>
@@ -189,7 +215,7 @@
                                 <svg class="ui-icon ui-icon-sm" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                             </span>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.petsteps" target="_blank" class="studio-app-tile" title="Magic Coloring: Toddler Paint on Google Play">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.petsteps&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_hero_coloring" target="_blank" rel="noopener noreferrer" class="studio-app-tile" title="Magic Coloring: Toddler Paint on Google Play" data-app-name="Magic Coloring" data-cta-location="home_hero">
                             <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaIoDL3v3Ruw_RxXFIjCqnr9BapT7-k0FEfzoFinLk4D-UMUZIDHcSNufUW2BYq1LxTAOKcMikRKhq3FHqO0ubOKd5-xKs=w240-h480-rw" alt="Magic Coloring App Icon" width="46" height="46">
                             <div class="studio-tile-info">
                                 <span class="studio-tile-name">Magic Coloring</span>
@@ -199,7 +225,7 @@
                                 <svg class="ui-icon ui-icon-sm" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                             </span>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.lansend" target="_blank" class="studio-app-tile" title="WiFi File Transfer &amp; PC Mirror on Google Play">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.lansend&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_hero_airtrans" target="_blank" rel="noopener noreferrer" class="studio-app-tile" title="WiFi File Transfer &amp; PC Mirror on Google Play" data-app-name="WiFi File Transfer" data-cta-location="home_hero">
                             <img src="https://play-lh.googleusercontent.com/By-3YENvEnnrKvx2CZBwDm5De664t2DtCZYYvnqjGzDGIXTk_Rcl-WuR_TGM19heoNNXnfbVMokcHsXwMlO2Qg=w240-h480-rw" alt="WiFi File Transfer App Icon" width="46" height="46">
                             <div class="studio-tile-info">
                                 <span class="studio-tile-name">WiFi File Transfer</span>
@@ -209,24 +235,24 @@
                                 <svg class="ui-icon ui-icon-sm" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                             </span>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.snapenglish" target="_blank" class="studio-app-tile" title="Freeze: App Blocker &amp; Focus on Google Play">
+                        <a href="freeze/" class="studio-app-tile" title="Freeze: App Blocker &amp; Focus Overview">
                             <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbOsJTTIJNvnFrDX0YSY5czetwicPKgmZkNLvqoMDNYVAeFP6FvSk2W5uZ0B_slPiOQPw9xnzeyXeXyVvySX3eB3zNaK30=w240-h480-rw" alt="Freeze App Icon" width="46" height="46">
                             <div class="studio-tile-info">
                                 <span class="studio-tile-name">Freeze</span>
                                 <span class="studio-tile-sub">App Blocker &amp; Deep Focus</span>
                             </div>
                             <span class="studio-tile-arrow" aria-hidden="true">
-                                <svg class="ui-icon ui-icon-sm" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                                <svg class="ui-icon ui-icon-sm" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                             </span>
                         </a>
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.toyjoyboxmini" target="_blank" class="studio-app-tile" title="Baby Tap: Calm Sensory Play on Google Play">
+                        <a href="baby-tap/" class="studio-app-tile" title="Baby Tap: Calm Sensory Play Overview">
                             <img src="https://play-lh.googleusercontent.com/cs9S2m4k2wCfc62smMA-WU2p--nBjnn_IIqHszza3I5w8vtemaGCcwbOOY64NqM7Lt6SlpgxGYUWw-mVNm9A=w240-h480-rw" alt="Baby Tap App Icon" width="46" height="46">
                             <div class="studio-tile-info">
                                 <span class="studio-tile-name">Baby Tap</span>
                                 <span class="studio-tile-sub">Calm Sensory Play for Toddlers</span>
                             </div>
                             <span class="studio-tile-arrow" aria-hidden="true">
-                                <svg class="ui-icon ui-icon-sm" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                                <svg class="ui-icon ui-icon-sm" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                             </span>
                         </a>
                     </div>
@@ -306,8 +332,8 @@
                         </div>
                     </div>
                     <div class="app-download-action">
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.pocketreceipt" target="_blank" class="download-badge-link" id="dl-link-pocketreceipt">
-                            <img src="assets/google-play-badge.svg" alt="Get Pocket Receipt on Google Play" class="google-play-img">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.pocketreceipt&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_card_pocketreceipt" target="_blank" rel="noopener noreferrer" class="download-badge-link" id="dl-link-pocketreceipt" data-app-name="Pocket Receipt" data-cta-location="home_card">
+                            <img src="assets/google-play-badge.svg" alt="Get Pocket Receipt on Google Play" class="google-play-img" width="180" height="53">
                         </a>
                         <a href="pocketreceipt/privacy/" class="app-privacy-link">Privacy</a>
                         <a href="pocketreceipt/terms/" class="app-privacy-link">Terms</a>
@@ -317,12 +343,12 @@
                     <div class="screenshot-carousel" id="carousel-pocketreceipt">
                         <div class="carousel-track-container">
                             <div class="carousel-track">
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphapvj6d580qAxqb1ucSI61pDpkIhsrF9zJcVIdo3JqqT-mH4znWjLAhfd9iBTQc-QVH59Smc8Bo32tU0pkMC10jDdUmKriW=w526-h296-rw" alt="Pocket Receipt Screenshot 1"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZcVV0s7xDzxsfzyXZnXOVKzKvJUEKGJXQ4WCAvXd_Skplkjy9vXPqBoy4vDx3p6_q0Qi1_ElZbeEcIPEO5NCG9HdsHwyQy=w526-h296-rw" alt="Pocket Receipt Screenshot 2"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphaioYdU3_Cpsx9W01VPvttnWriCIds3BgTrIoRKhnvueo2KbqK6TLzWRSQ2HUxAB-PRx2dDxfEOde36sW2zLW9jILQwyg=w526-h296-rw" alt="Pocket Receipt Screenshot 3"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphankdlLI_WIzzd43rH82A_TZ_tjuGtxYiJJ3nEMyfIAXlv9n8mVszASH_b_lZlJlbNKdEEhwURNXkno9smdtxVcq5kFvn0=w526-h296-rw" alt="Pocket Receipt Screenshot 4"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZcirB8KUpIZQ5TOFVTn1HVwwLmq2C_MZgv3F8NtfYPwX3yI_Vy0SyB92YXo7uFs0Vkwvo0yU-7LlNwnEEs-qxEcXljMA=w526-h296-rw" alt="Pocket Receipt Screenshot 5"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbl_fKdhfq6QOH3sZjv2lkOHGnTkaZaPd3W7uj-Xdg_PTQZkuAjSnJGAHooHpU5avjcMgUnQX8VpJKabHcYdJk_qjeEfco=w526-h296-rw" alt="Pocket Receipt Screenshot 6"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphapvj6d580qAxqb1ucSI61pDpkIhsrF9zJcVIdo3JqqT-mH4znWjLAhfd9iBTQc-QVH59Smc8Bo32tU0pkMC10jDdUmKriW=w526-h296-rw" alt="Pocket Receipt instant digital receipt and invoice maker screen" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZcVV0s7xDzxsfzyXZnXOVKzKvJUEKGJXQ4WCAvXd_Skplkjy9vXPqBoy4vDx3p6_q0Qi1_ElZbeEcIPEO5NCG9HdsHwyQy=w526-h296-rw" alt="Pocket Receipt custom invoice branding, tax, and signature options" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphaioYdU3_Cpsx9W01VPvttnWriCIds3BgTrIoRKhnvueo2KbqK6TLzWRSQ2HUxAB-PRx2dDxfEOde36sW2zLW9jILQwyg=w526-h296-rw" alt="Pocket Receipt clean PDF receipt preview and sharing" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphankdlLI_WIzzd43rH82A_TZ_tjuGtxYiJJ3nEMyfIAXlv9n8mVszASH_b_lZlJlbNKdEEhwURNXkno9smdtxVcq5kFvn0=w526-h296-rw" alt="Pocket Receipt offline expense and receipt organizer list" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZcirB8KUpIZQ5TOFVTn1HVwwLmq2C_MZgv3F8NtfYPwX3yI_Vy0SyB92YXo7uFs0Vkwvo0yU-7LlNwnEEs-qxEcXljMA=w526-h296-rw" alt="Pocket Receipt itemized line items and tax calculation" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbl_fKdhfq6QOH3sZjv2lkOHGnTkaZaPd3W7uj-Xdg_PTQZkuAjSnJGAHooHpU5avjcMgUnQX8VpJKabHcYdJk_qjeEfco=w526-h296-rw" alt="Pocket Receipt local-first financial privacy storage" width="526" height="296" loading="lazy"></div>
                             </div>
                         </div>
                         <button class="carousel-btn btn-prev" aria-label="Previous screenshot">
@@ -376,8 +402,8 @@
                         </div>
                     </div>
                     <div class="app-download-action">
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.petsteps" target="_blank" class="download-badge-link" id="dl-link-coloring">
-                            <img src="assets/google-play-badge.svg" alt="Get Magic Coloring on Google Play" class="google-play-img">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.petsteps&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_card_coloring" target="_blank" rel="noopener noreferrer" class="download-badge-link" id="dl-link-coloring" data-app-name="Magic Coloring" data-cta-location="home_card">
+                            <img src="assets/google-play-badge.svg" alt="Get Magic Coloring on Google Play" class="google-play-img" width="180" height="53">
                         </a>
                         <a href="coloring/privacy/" class="app-privacy-link">Privacy</a>
                     </div>
@@ -386,12 +412,12 @@
                     <div class="screenshot-carousel" id="carousel-coloring">
                         <div class="carousel-track-container">
                             <div class="carousel-track">
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/Vd3kTQWWk88rw7HTHGYIg5dfiJ84tQhsTB_0wgEaAp7ht7bkPbLz5EQuSHlNbvBFwYfvNKI8aZisCJbYy4Xb=w526-h296-rw" alt="Magic Coloring Screenshot 1"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/1LW6fyJ3iA_L1B9KaEoELlKbJFv0HR2XTh3iMK2UnX7Ey2jnOfJMHOVb7ojfojIJv7UOY9Te_YkbPYoUbFyHXCs=w526-h296-rw" alt="Magic Coloring Screenshot 2"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/F0jVX9QCG7DKF91TcWw0DjLg56CZlkB9MiRdX6fmitAfQ6zovX6m8nYeOCKow05N3icCLQdiv1Q9yBI0K6VT=w526-h296-rw" alt="Magic Coloring Screenshot 3"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/TLMnsIcmPakRneLxyZLZVVIjjb_Pao83ng5EJ-_zQokLMvet78EFqpPZqyhCajMLQimtnFz-Tv7904l9i_jB5A=w526-h296-rw" alt="Magic Coloring Screenshot 4"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/_ocZ7gobR1OC6itJCD6ACet3e29N9cPeXDlh1hEXk3c91ZAS3bCQ2o7aDLaDnOY2B05Awn0G5M_9xdCvPjItTQ=w526-h296-rw" alt="Magic Coloring Screenshot 5"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/IbTjwSZ8hd3G1Pu4lXh391hqPnKolew2Tm_-gAMDkh5zbpvcgkhDPJAdj47M0_c0iObMcFLkSyVoKkmjy-UXHQ=w526-h296-rw" alt="Magic Coloring Screenshot 6"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/Vd3kTQWWk88rw7HTHGYIg5dfiJ84tQhsTB_0wgEaAp7ht7bkPbLz5EQuSHlNbvBFwYfvNKI8aZisCJbYy4Xb=w526-h296-rw" alt="Magic Coloring ad-free toddler paint canvas and brushes" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/1LW6fyJ3iA_L1B9KaEoELlKbJFv0HR2XTh3iMK2UnX7Ey2jnOfJMHOVb7ojfojIJv7UOY9Te_YkbPYoUbFyHXCs=w526-h296-rw" alt="Magic Coloring 400+ cute animal and vehicle coloring pages" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/F0jVX9QCG7DKF91TcWw0DjLg56CZlkB9MiRdX6fmitAfQ6zovX6m8nYeOCKow05N3icCLQdiv1Q9yBI0K6VT=w526-h296-rw" alt="Magic Coloring child-safe offline drawing mode for toddlers" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/TLMnsIcmPakRneLxyZLZVVIjjb_Pao83ng5EJ-_zQokLMvet78EFqpPZqyhCajMLQimtnFz-Tv7904l9i_jB5A=w526-h296-rw" alt="Magic Coloring easy fill colors for little hands" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/_ocZ7gobR1OC6itJCD6ACet3e29N9cPeXDlh1hEXk3c91ZAS3bCQ2o7aDLaDnOY2B05Awn0G5M_9xdCvPjItTQ=w526-h296-rw" alt="Magic Coloring creative stickers and patterns for kids" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/IbTjwSZ8hd3G1Pu4lXh391hqPnKolew2Tm_-gAMDkh5zbpvcgkhDPJAdj47M0_c0iObMcFLkSyVoKkmjy-UXHQ=w526-h296-rw" alt="Magic Coloring completed toddler artwork gallery" width="526" height="296" loading="lazy"></div>
                             </div>
                         </div>
                         <button class="carousel-btn btn-prev" aria-label="Previous screenshot">
@@ -445,8 +471,8 @@
                         </div>
                     </div>
                     <div class="app-download-action">
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.lansend" target="_blank" class="download-badge-link" id="dl-link-airtrans">
-                            <img src="assets/google-play-badge.svg" alt="Get WiFi File Transfer on Google Play" class="google-play-img">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.lansend&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_card_airtrans" target="_blank" rel="noopener noreferrer" class="download-badge-link" id="dl-link-airtrans" data-app-name="WiFi File Transfer" data-cta-location="home_card">
+                            <img src="assets/google-play-badge.svg" alt="Get WiFi File Transfer on Google Play" class="google-play-img" width="180" height="53">
                         </a>
                         <a href="airtransfer/privacy/" class="app-privacy-link">Privacy</a>
                     </div>
@@ -455,12 +481,12 @@
                     <div class="screenshot-carousel" id="carousel-airtrans">
                         <div class="carousel-track-container">
                             <div class="carousel-track">
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/KI4T3KDTS3m4PTnZfKoEgf0bnPXaQOC60G31zu8ASeLXKQbENFUibF3A0Awv1KjTdzjmjVxWPK2kPvmr7yEBGQ=w526-h296-rw" alt="WiFi File Transfer Screenshot 1"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/NlkbcB9ZcroDR9ymZxcO35aP2zVJNT6iwFazAnfO1_Wdwvv3VFBuSPo1G66HtjEflkvYVUpTIhdieeAbUsa8mw=w526-h296-rw" alt="WiFi File Transfer Screenshot 2"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/ykBZPvVkacLVMryE8Q03WSmQGs1M9CWO9Hf8D-jSNSW6Rpm7z9PA9SlMx77sN34DoMptK7dH7jeYA1oWm-7QrQ=w526-h296-rw" alt="WiFi File Transfer Screenshot 3"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/AE8jp6ab9SiQf4hx92LFWERLZpg2mnCV7koWFu7FZocNozRpi8PMiYs3qWfDKXm8X-i-6u2u9oalN8C6JqSktQ=w526-h296-rw" alt="WiFi File Transfer Screenshot 4"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/wFzXR5M2TAWnkYi0VcSuY1QqgU23HNf1Sas1PuST1DltepKTr0dLivIF2kO-tQm6t6ObLJ17TcTOD6bynfb0=w526-h296-rw" alt="WiFi File Transfer Screenshot 5"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/URwzkYeQEAD6VgCdA9hH5qbhR2y2PbICh_uVEs-qn-W7EvTSMsCBGPW7mUldgMBxH3Cb49kSLXzEj_qJUCbU2A=w526-h296-rw" alt="WiFi File Transfer Screenshot 6"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/KI4T3KDTS3m4PTnZfKoEgf0bnPXaQOC60G31zu8ASeLXKQbENFUibF3A0Awv1KjTdzjmjVxWPK2kPvmr7yEBGQ=w526-h296-rw" alt="WiFi File Transfer local wireless connection between Android and PC" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/NlkbcB9ZcroDR9ymZxcO35aP2zVJNT6iwFazAnfO1_Wdwvv3VFBuSPo1G66HtjEflkvYVUpTIhdieeAbUsa8mw=w526-h296-rw" alt="WiFi File Transfer browser-based screen mirroring without PC software" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/ykBZPvVkacLVMryE8Q03WSmQGs1M9CWO9Hf8D-jSNSW6Rpm7z9PA9SlMx77sN34DoMptK7dH7jeYA1oWm-7QrQ=w526-h296-rw" alt="WiFi File Transfer fast photo and video transfer over local Wi-Fi" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/AE8jp6ab9SiQf4hx92LFWERLZpg2mnCV7koWFu7FZocNozRpi8PMiYs3qWfDKXm8X-i-6u2u9oalN8C6JqSktQ=w526-h296-rw" alt="WiFi File Transfer QR code instant desktop browser pairing" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/wFzXR5M2TAWnkYi0VcSuY1QqgU23HNf1Sas1PuST1DltepKTr0dLivIF2kO-tQm6t6ObLJ17TcTOD6bynfb0=w526-h296-rw" alt="WiFi File Transfer drag and drop files between phone and computer" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/URwzkYeQEAD6VgCdA9hH5qbhR2y2PbICh_uVEs-qn-W7EvTSMsCBGPW7mUldgMBxH3Cb49kSLXzEj_qJUCbU2A=w526-h296-rw" alt="WiFi File Transfer private zero-cloud local network file sharing" width="526" height="296" loading="lazy"></div>
                             </div>
                         </div>
                         <button class="carousel-btn btn-prev" aria-label="Previous screenshot">
@@ -514,9 +540,10 @@
                         </div>
                     </div>
                     <div class="app-download-action">
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.snapenglish" target="_blank" class="download-badge-link" id="dl-link-freeze">
-                            <img src="assets/google-play-badge.svg" alt="Get Freeze on Google Play" class="google-play-img">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.snapenglish&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_card_freeze" target="_blank" rel="noopener noreferrer" class="download-badge-link" id="dl-link-freeze" data-app-name="Freeze" data-cta-location="home_card">
+                            <img src="assets/google-play-badge.svg" alt="Get Freeze on Google Play" class="google-play-img" width="180" height="53">
                         </a>
+                        <a href="freeze/" class="app-learn-link">Learn More &rarr;</a>
                         <a href="se/privacy/" class="app-privacy-link">Privacy</a>
                     </div>
                 </div>
@@ -524,11 +551,11 @@
                     <div class="screenshot-carousel" id="carousel-freeze">
                         <div class="carousel-track-container">
                             <div class="carousel-track">
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZbvBql8aPK-We6kE-TNrLQn_cVZbjQyPSBNOLLQjBuV42AWTbTBrrAN8zf4UjvLDt0em5KcnUi9ik7nCMR7z2EJrErp9A=w526-h296-rw" alt="Freeze Screenshot 1"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphY38aOBU6unW8gIDAp-OqYYYko0p1bm8rSPf35oILo_Py2KYVE0gfvgYhCoaCB4mEIb5tNY6kfdQp6TgiVdLF6WZ7h_Nw=w526-h296-rw" alt="Freeze Screenshot 2"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZfaFy8enmjl_tOu_B_eJLc_Q5I7apf-abhVPvJ1PNcOuzDSYMwpdLoj3r8iCWRIZN5KLFMFPHkv5ZHKuCIyBq7qw83tevq=w526-h296-rw" alt="Freeze Screenshot 3"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphblFZ_R1s7DuxEHL6FKKnb8x67X5oIYsy6NH0hgrF0lLW04HOnu5vMtK2EGa4RHksVca3Y1_LWy5a6PlVrsJwO2_5fBsMNU=w526-h296-rw" alt="Freeze Screenshot 4"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecpha4GZL1dAMSesNLyvyIANElNtx3UK9ITQb6Me_S8QstUFPv2Ht_FZnsYat1n8qIwPjGfjLYocjWJPAsITdpcv3gqjqn0DQR=w526-h296-rw" alt="Freeze Screenshot 5"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZbvBql8aPK-We6kE-TNrLQn_cVZbjQyPSBNOLLQjBuV42AWTbTBrrAN8zf4UjvLDt0em5KcnUi9ik7nCMR7z2EJrErp9A=w526-h296-rw" alt="Freeze Android app blocker main focus control dashboard" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphY38aOBU6unW8gIDAp-OqYYYko0p1bm8rSPf35oILo_Py2KYVE0gfvgYhCoaCB4mEIb5tNY6kfdQp6TgiVdLF6WZ7h_Nw=w526-h296-rw" alt="Freeze minimalist calming lock screen to stop doomscrolling" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZfaFy8enmjl_tOu_B_eJLc_Q5I7apf-abhVPvJ1PNcOuzDSYMwpdLoj3r8iCWRIZN5KLFMFPHkv5ZHKuCIyBq7qw83tevq=w526-h296-rw" alt="Freeze custom focus schedules for deep work and study" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphblFZ_R1s7DuxEHL6FKKnb8x67X5oIYsy6NH0hgrF0lLW04HOnu5vMtK2EGa4RHksVca3Y1_LWy5a6PlVrsJwO2_5fBsMNU=w526-h296-rw" alt="Freeze select distracting social media apps to block locally" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/pcsb/AEecpha4GZL1dAMSesNLyvyIANElNtx3UK9ITQb6Me_S8QstUFPv2Ht_FZnsYat1n8qIwPjGfjLYocjWJPAsITdpcv3gqjqn0DQR=w526-h296-rw" alt="Freeze distraction-free digital wellbeing overview" width="526" height="296" loading="lazy"></div>
                             </div>
                         </div>
                         <button class="carousel-btn btn-prev" aria-label="Previous screenshot">
@@ -581,9 +608,10 @@
                         </div>
                     </div>
                     <div class="app-download-action">
-                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.toyjoyboxmini" target="_blank" class="download-badge-link" id="dl-link-tinytaps">
-                            <img src="assets/google-play-badge.svg" alt="Get Baby Tap on Google Play" class="google-play-img">
+                        <a href="https://play.google.com/store/apps/details?id=com.toyjoygames.toyjoyboxmini&referrer=utm_source%3Dtoyjoygames_web%26utm_medium%3Dorganic%26utm_campaign%3Dhome_card_babytap" target="_blank" rel="noopener noreferrer" class="download-badge-link" id="dl-link-tinytaps" data-app-name="Baby Tap" data-cta-location="home_card">
+                            <img src="assets/google-play-badge.svg" alt="Get Baby Tap on Google Play" class="google-play-img" width="180" height="53">
                         </a>
+                        <a href="baby-tap/" class="app-learn-link">Learn More &rarr;</a>
                         <a href="babytoy/privacy/" class="app-privacy-link">Privacy</a>
                     </div>
                 </div>
@@ -591,12 +619,12 @@
                     <div class="screenshot-carousel" id="carousel-tinytaps">
                         <div class="carousel-track-container">
                             <div class="carousel-track">
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/ZY2Gi9LyB90U-ReBhb_rNDuCbpTHb5NZG9IOK9BBncvqrgKe-kR9veTSGMQccdQETtiQZtUGlToYwK_BsBds0A=w526-h296-rw" alt="Baby Tap Screenshot 1"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/cX_YbExmxqxUPAUNAyjq4LWRq567vviNYuq5tHbTSkfqClc0D1bk9he2TEBieumhx2hLNQlyxkNQEoj7Es1pkA=w526-h296-rw" alt="Baby Tap Screenshot 2"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/5FtoxV5_J5c46tSA1PO6gIt1jd9YHpc-c-ZkdGDUsW5bb7cromVHS6clGeYjTsx85bKpiG5mhxR9oCiB46ocrg=w526-h296-rw" alt="Baby Tap Screenshot 3"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/E9KRwDxPgKGuEs0pkGWE6XCxLC7JaAqKaGNWC9EFNpSZL5ziL5LNfYosDusAQCQiGuETX992wpF9F-qRDk5B9A=w526-h296-rw" alt="Baby Tap Screenshot 4"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/cJvZPkH5bHQBjxxhKp9ZnzrIbBHDhgZ5GjUhjskl_IIX6doYfat8Yr0A-yvlRWlrwCBPbPzhSe-fm7nkoJQtC8U=w526-h296-rw" alt="Baby Tap Screenshot 5"></div>
-                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/yQYOo7S_CIqIc0pKqkqId1mHa0D5kVZXvlpup3OqxpHEoU-S_MUil3lsnhG-yOnLxq94hv8cdxlQUCGpDG3slg=w526-h296-rw" alt="Baby Tap Screenshot 6"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/ZY2Gi9LyB90U-ReBhb_rNDuCbpTHb5NZG9IOK9BBncvqrgKe-kR9veTSGMQccdQETtiQZtUGlToYwK_BsBds0A=w526-h296-rw" alt="Baby Tap high-contrast calm sensory play screen for infants" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/cX_YbExmxqxUPAUNAyjq4LWRq567vviNYuq5tHbTSkfqClc0D1bk9he2TEBieumhx2hLNQlyxkNQEoj7Es1pkA=w526-h296-rw" alt="Baby Tap gentle interactive touch animations for toddlers" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/5FtoxV5_J5c46tSA1PO6gIt1jd9YHpc-c-ZkdGDUsW5bb7cromVHS6clGeYjTsx85bKpiG5mhxR9oCiB46ocrg=w526-h296-rw" alt="Baby Tap soothing acoustic feedback and simple shapes" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/E9KRwDxPgKGuEs0pkGWE6XCxLC7JaAqKaGNWC9EFNpSZL5ziL5LNfYosDusAQCQiGuETX992wpF9F-qRDk5B9A=w526-h296-rw" alt="Baby Tap ad-free offline sensory play for travel and flights" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/cJvZPkH5bHQBjxxhKp9ZnzrIbBHDhgZ5GjUhjskl_IIX6doYfat8Yr0A-yvlRWlrwCBPbPzhSe-fm7nkoJQtC8U=w526-h296-rw" alt="Baby Tap built-in toddler-safe child screen lock mode" width="526" height="296" loading="lazy"></div>
+                                <div class="carousel-slide"><img src="https://play-lh.googleusercontent.com/yQYOo7S_CIqIc0pKqkqId1mHa0D5kVZXvlpup3OqxpHEoU-S_MUil3lsnhG-yOnLxq94hv8cdxlQUCGpDG3slg=w526-h296-rw" alt="Baby Tap low-stimulation colors for babies and infants" width="526" height="296" loading="lazy"></div>
                             </div>
                         </div>
                         <button class="carousel-btn btn-prev" aria-label="Previous screenshot">
@@ -687,6 +715,6 @@
     </footer>
 
     <!-- App Logic -->
-    <script src="app.js?v=20261210"></script>
+    <script src="app.js?v=20261212"></script>
 </body>
 </html>
