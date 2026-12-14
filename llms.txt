@@ -8,7 +8,7 @@
 
 ## Featured Experiment Apps (Detailed Product Pages)
 
-- [Baby Tap: Calm Sensory Play](https://toyjoygames.com/lulutap/): 100% ad-free, completely offline Android sensory play app for infants and young toddlers. Features gentle high-contrast animations, calming acoustic feedback, a built-in toddler-safe child screen lock (compatible with Android App Pinning), and zero account or ad tracking.
+- [LuluTap: Calm Baby Sensory](https://toyjoygames.com/lulutap/): 100% ad-free, completely offline Android sensory play app for infants and young toddlers. Features gentle high-contrast animations, calming acoustic feedback, a built-in toddler-safe child screen lock (compatible with Android App Pinning), and zero account or ad tracking.
   - Google Play: https://play.google.com/store/apps/details?id=com.toyjoygames.toyjoyboxmini
   - Privacy Policy: https://toyjoygames.com/lulutap/privacy/
   - Best for: Parents looking for a calm, low-stimulation, ad-free offline baby app for flights, car rides, or quiet moments without cartoon overload.
