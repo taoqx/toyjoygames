@@ -1,5 +1,5 @@
 /**
- * Baby Tap Web Playable — 9-Language Internationalization
+ * LuluTap Web Playable — 9-Language Internationalization
  * Supported: EN, ZH, DE, IT, ES, PT, FR, JA, KO
  * Auto-detects browser language, supports ?lang=xx URL param & localStorage persistence.
  */
@@ -18,8 +18,8 @@ window.BABY_TAP_I18N = (function () {
 
   var DICT = {
     en: {
-      pageTitle: "Baby Tap — Calm Sensory Play · 15s Web Preview",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — Calm Sensory Play · 15s Web Preview",
+      appName: "LuluTap",
       tagline: "Calm Sensory Play · 100% Ad-Free",
       getApp: "GET APP",
       soundOn: "Sound On",
@@ -41,7 +41,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "Tap anywhere or swipe to explore!",
       backHome: "Back to Home",
       modalBadge: "15s Preview Complete",
-      modalTitle: "Enjoying Baby Tap?",
+      modalTitle: "Enjoying LuluTap?",
       modalSubtitle:
         "Download the full Android app on Google Play for calm, worry-free sensory play anywhere.",
       featLockTitle: "Baby-Proof Screen Lock",
@@ -72,8 +72,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     zh: {
-      pageTitle: "Baby Tap — 温和宝宝感官玩具 · 15秒在线试玩",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — 温和宝宝感官玩具 · 15秒在线试玩",
+      appName: "LuluTap",
       tagline: "低刺激感官早教 · 100% 零广告",
       getApp: "下载 App",
       soundOn: "音效开",
@@ -95,7 +95,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "轻点任意位置或上下滑动，感受柔和木琴音效",
       backHome: "返回首页",
       modalBadge: "15 秒试玩结束",
-      modalTitle: "喜欢 Baby Tap 吗？",
+      modalTitle: "喜欢 LuluTap 吗？",
       modalSubtitle:
         "前往 Google Play 下载完整版 App，随时随地给宝宝安心、柔和的感官陪伴。",
       featLockTitle: "100% 防误触儿童锁",
@@ -126,8 +126,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     de: {
-      pageTitle: "Baby Tap — Ruhiges Sensorik-Spiel · 15s Web-Vorschau",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — Ruhiges Sensorik-Spiel · 15s Web-Vorschau",
+      appName: "LuluTap",
       tagline: "Ruhiges Sensorik-Spiel · 100 % werbefrei",
       getApp: "APP HOLEN",
       soundOn: "Ton an",
@@ -149,7 +149,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "Tippe überall oder wische zum Entdecken!",
       backHome: "Zurück zur Startseite",
       modalBadge: "15s Vorschau beendet",
-      modalTitle: "Gefällt dir Baby Tap?",
+      modalTitle: "Gefällt dir LuluTap?",
       modalSubtitle:
         "Lade die vollständige Android-App bei Google Play herunter — für ruhiges, sorgenfreies Spielen überall.",
       featLockTitle: "100 % Kindersicherung",
@@ -180,8 +180,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     it: {
-      pageTitle: "Baby Tap — Gioco Sensoriale Calmo · Anteprima Web 15s",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — Gioco Sensoriale Calmo · Anteprima Web 15s",
+      appName: "LuluTap",
       tagline: "Gioco sensoriale calmo · 100% senza pubblicità",
       getApp: "SCARICA APP",
       soundOn: "Audio on",
@@ -203,7 +203,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "Tocca ovunque o scorri per esplorare!",
       backHome: "Torna alla Home",
       modalBadge: "Anteprima di 15s terminata",
-      modalTitle: "Ti è piaciuto Baby Tap?",
+      modalTitle: "Ti è piaciuto LuluTap?",
       modalSubtitle:
         "Scarica l'app Android completa su Google Play per un gioco sensoriale sereno e sicuro ovunque.",
       featLockTitle: "Blocco Schermo Bimbi",
@@ -234,8 +234,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     es: {
-      pageTitle: "Baby Tap — Juego Sensorial Tranquilo · Prueba Web 15s",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — Juego Sensorial Tranquilo · Prueba Web 15s",
+      appName: "LuluTap",
       tagline: "Juego sensorial tranquilo · 100 % sin anuncios",
       getApp: "OBTENER APP",
       soundOn: "Sonido",
@@ -257,7 +257,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "¡Toca en cualquier lugar o desliza para explorar!",
       backHome: "Volver al inicio",
       modalBadge: "Prueba de 15s finalizada",
-      modalTitle: "¿Te gustó Baby Tap?",
+      modalTitle: "¿Te gustó LuluTap?",
       modalSubtitle:
         "Descarga la app completa para Android en Google Play y disfruta de juego sensorial tranquilo en cualquier lugar.",
       featLockTitle: "Bloqueo a prueba de bebés",
@@ -288,8 +288,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     pt: {
-      pageTitle: "Baby Tap — Brincadeira Sensorial Calma · Prévia Web 15s",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — Brincadeira Sensorial Calma · Prévia Web 15s",
+      appName: "LuluTap",
       tagline: "Brincadeira sensorial calma · 100% sem anúncios",
       getApp: "BAIXAR APP",
       soundOn: "Som ligado",
@@ -311,7 +311,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "Toque em qualquer lugar ou deslize para explorar!",
       backHome: "Voltar ao início",
       modalBadge: "Prévia de 15s concluída",
-      modalTitle: "Gostou do Baby Tap?",
+      modalTitle: "Gostou do LuluTap?",
       modalSubtitle:
         "Baixe o app completo para Android no Google Play e tenha brincadeiras sensoriais tranquilas em qualquer lugar.",
       featLockTitle: "Bloqueio Infantil Seguro",
@@ -342,8 +342,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     fr: {
-      pageTitle: "Baby Tap — Éveil Sensoriel Doux · Aperçu Web 15s",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — Éveil Sensoriel Doux · Aperçu Web 15s",
+      appName: "LuluTap",
       tagline: "Éveil sensoriel doux · 100 % sans pub",
       getApp: "TÉLÉCHARGER",
       soundOn: "Son activé",
@@ -365,7 +365,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "Touchez partout ou faites glisser pour explorer !",
       backHome: "Retour à l'accueil",
       modalBadge: "Aperçu de 15s terminé",
-      modalTitle: "Vous aimez Baby Tap ?",
+      modalTitle: "Vous aimez LuluTap ?",
       modalSubtitle:
         "Téléchargez l'application Android complète sur Google Play pour un moment d'éveil calme et sûr partout.",
       featLockTitle: "Verrouillage Bébé Sûr",
@@ -396,8 +396,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     ja: {
-      pageTitle: "Baby Tap — やさしい赤ちゃん知育アプリ · 15秒Web体験",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — やさしい赤ちゃん知育アプリ · 15秒Web体験",
+      appName: "LuluTap",
       tagline: "低刺激のやさしい知育遊び · 完全広告なし",
       getApp: "アプリ入手",
       soundOn: "音声オン",
@@ -419,7 +419,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "画面をタップしたり上下にスワイプしてみよう！",
       backHome: "ホームに戻る",
       modalBadge: "15秒おためし終了",
-      modalTitle: "Baby Tap を気に入りましたか？",
+      modalTitle: "LuluTap を気に入りましたか？",
       modalSubtitle:
         "Google Play で完全版 Android アプリをダウンロードして、いつでも安心のやさしい遊び時間を。",
       featLockTitle: "誤操作防止チャイルドロック",
@@ -450,8 +450,8 @@ window.BABY_TAP_I18N = (function () {
     },
 
     ko: {
-      pageTitle: "Baby Tap — 차분한 아기 감각 놀이 · 15초 웹 체험",
-      appName: "Baby Tap",
+      pageTitle: "LuluTap — 차분한 아기 감각 놀이 · 15초 웹 체험",
+      appName: "LuluTap",
       tagline: "저자극 감각 놀이 · 100% 광고 없음",
       getApp: "앱 받기",
       soundOn: "소리 켜짐",
@@ -473,7 +473,7 @@ window.BABY_TAP_I18N = (function () {
       gameHint: "화면 어디든 터치하거나 위아래로 넘겨보세요!",
       backHome: "홈으로 돌아가기",
       modalBadge: "15초 체험 종료",
-      modalTitle: "Baby Tap이 마음에 드셨나요?",
+      modalTitle: "LuluTap이 마음에 드셨나요?",
       modalSubtitle:
         "Google Play에서 정식 Android 앱을 다운로드하고 언제 어디서나 안심하고 아기에게 건네주세요.",
       featLockTitle: "100% 아기 안심 화면 잠금",
